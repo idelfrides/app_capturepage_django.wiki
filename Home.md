@@ -18,14 +18,14 @@ Help those people/profissional works with Digital Marketing and Digital influenc
 
 ### TECNOLOGIES USED
 
-* Django 2.2.2 
-* Python 3.6.2 - the python interpreter version
+* Django 2.x.x 
+* Python 3.x - the python interpreter version
 
 * Bootstrap 4 to build front-end app, the views. 
         Learn Bootstrap 4 --> check out this [website](https://getbootstrap.com/)
 
 ### DESIGN
-* The app builded as RESPONSIVE layout an components, so it´s a 100% responsive app. 
+* The app builded as RESPONSIVE layout on all components, so it´s a 100% responsive app. 
  
 
 **About Django**
